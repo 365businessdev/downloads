@@ -6,7 +6,7 @@ A runtime package is a precompiled application package that you can use in your 
 
 ## Application Information
 **Version:** 17.14.335.30583<br>
-**Updated:** 12/19/2026
+**Updated:** 12/20/2026
 
 <div class="alert alert-info">
     <i class="fa-duotone fa-solid fa-circle-info fa-xl"></i>
@@ -318,6 +318,7 @@ The following table lists the various on-premise platform versions that have bee
 | `27.11.54058.0` | Business Central 2025 Release Wave 2 Cumulative Update 11 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=27.11.54058.0) |
 | `27.12.55425.0` | Business Central 2025 Release Wave 2 Cumulative Update 12 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=27.12.55425.0) |
 | `27.13.57301.0` | Business Central 2025 Release Wave 2 Cumulative Update 13 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=27.13.57301.0) |
+| `27.14.59423.0` | Business Central 2025 Release Wave 2 Cumulative Update 14 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=27.14.59423.0) |
 
  ## Business Central 2026 Release Wave 1 (BC 28)
  
@@ -331,6 +332,7 @@ The following table lists the various on-premise platform versions that have bee
 | `28.5.54151.0` | Business Central 2026 Release Wave 1 Cumulative Update 5 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=28.5.54151.0) |
 | `28.6.55443.0` | Business Central 2026 Release Wave 1 Cumulative Update 6 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=28.6.55443.0) |
 | `28.7.57329.0` | Business Central 2026 Release Wave 1 Cumulative Update 7 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=28.7.57329.0) |
+| `28.8.59426.0` | Business Central 2026 Release Wave 1 Cumulative Update 8 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=28.8.59426.0) |
 
  ## Business Central 2026 Release Wave 2 (BC 29)
  
@@ -338,6 +340,7 @@ The following table lists the various on-premise platform versions that have bee
 | --- | --- | --- | --- |
 | `29.0.54011.55407` | Business Central 2026 Release Wave 2  | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=29.0.54011.55407) |
 | `29.1.57326.57497` | Business Central 2026 Release Wave 2 Cumulative Update 1 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=29.1.57326.57497) |
+| `29.2.59433.0` | Business Central 2026 Release Wave 2 Cumulative Update 2 | 17.14.335.30583 | [Download](https://365businessapi.com/api/SoftwareDownload?AppId=b03f5a4d-d257-4177-9881-7fba3c4cc5c5&version=29.2.59433.0) |
 
 
 # See also
